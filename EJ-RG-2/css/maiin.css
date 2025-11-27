@@ -1,0 +1,121 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #222;
+}
+
+body {
+    margin: 0px;
+    background: #f7f7f7;
+}
+
+header {
+    background: #ffffff;
+    border-bottom: 1px solid #ddd;
+    padding: 10px 16px;
+}
+
+/* Estilo para el <h1> (título principal) */
+header h1 { 
+    margin: 0px;
+    font-size: 24px;
+}
+
+.menu a {
+    text-decoration: none;
+    margin-right: 12px;
+    color: #555;
+}
+
+.menu a:hover {
+    color: #000;
+}
+
+/* Estilos para la sección principal de bienvenida/búsqueda */
+.main {
+    background: #e8f0e6; /* Fondo verde muy claro, simula disponibilidad/bienvenida */
+    border-bottom: 1px solid #cfe0cc;
+    padding: 24px 16px;
+    text-align: center;
+}
+
+.main h2,
+.lead {
+    margin: 0 0 12px;
+    text-align: center;
+}
+
+.lead::first-letter {
+    color: #0b7a2a;
+    font-size: 20px;
+}
+
+/* Estilo para los botones (consultar, reservar) */
+.boton {
+    display: inline-block;
+    background: #0b7a2a; /* Color verde para la confirmación */
+    color: #ffffff;
+    padding: 8px 14px;
+    border: 1px solid #096524;
+    text-decoration: none;
+    border-radius: 4px;
+}
+
+.boton:hover {
+    background: #096524;
+}
+
+/* Pseudo-elemento para añadir la flecha de acción */
+a[data-cta]::before {
+    content: "»";
+    margin-right: 5px; /* Separación de la flecha del texto */
+}
+
+/* ... (Estilos existentes como .boton, .main, etc.) ... */
+
+/* Estilos para el botón de acción (el último que tenías) */
+.boton:hover {
+    background: #096524;
+}
+
+a[data-cta]::before {
+    content: "»";
+    margin-right: 5px; 
+}
+
+/* === INICIO DE LOS NUEVOS ESTILOS DEL MENÚ === */
+
+/* Estilos para el contenedor del menú */
+.menu {
+    /* Aquí puedes centrar el menú si lo deseas, o colocarlo a la derecha */
+    text-align: right; 
+    padding-top: 10px; /* Separación del título */
+}
+
+/* Estilos para los enlaces <a> dentro del menú */
+.menu a {
+    text-decoration: none; /* Quitar el subrayado */
+    margin-right: 12px;
+    color: #555; /* Color gris suave */
+    padding: 5px 0; /* Espacio vertical alrededor del texto */
+    display: inline-block; /* Permite aplicar el padding y margen */
+}
+
+/* Efecto al pasar el ratón */
+.menu a:hover {
+    color: #000; /* Texto se vuelve negro */
+    border-bottom: 2px solid #0b7a2a; /* Subrayado temático verde */
+}
+
+/* Estilo para el botón de acción (Mi Check-In) */
+.boton {
+    /* Estilos heredados del botón general, usa el color verde destacado */
+    background: #0b7a2a; 
+    color: #ffffff;
+    padding: 8px 14px;
+    border-radius: 4px;
+    /* Asegura que el botón se vea como un botón y no como un enlace simple */
+}
+
+/* === FIN DE LOS NUEVOS ESTILOS DEL MENÚ === */
+
